@@ -21,4 +21,13 @@ I’m an award-winning Principal-level Data Scientist and Architect with 9+ year
 
 Let’s connect if you’re building or hiring for the next generation of enterprise and ethical AI / ML / Gen AI / Agentic AI solutions.
 
-📫 How to reach me ... Drop a mail to royanannya1995@gmail.com :)
+📫 How to reach me ... 
+
+| Platform | Link |
+|---|---|
+| LinkedIn | [linkedin.com/in/royanannya](https://www.linkedin.com/in/royanannya/) |
+| Instagram | [@aiunboxedwithana](https://www.instagram.com/aiunboxedwithana/) |
+| dev.to | [dev.to/royanannya](https://dev.to/royanannya) |
+| GitHub | [github.com/royanannya](https://github.com/royanannya) |
+| BingeBot code | [github.com/royanannya/ai-bingebot](https://github.com/royanannya/ai-bingebot) |
+| BingeBot live app | [main.di48hrhyf3u2b.amplifyapp.com](https://main.di48hrhyf3u2b.amplifyapp.com) |
